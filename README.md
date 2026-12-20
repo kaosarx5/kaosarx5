@@ -1,16 +1,30 @@
-## Hi there 👋
+# Kaosar Mahamud
 
-<!--
-**kaosarx5/kaosarx5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Sportswear & Brand Designer · Graphic Designer · UI/UX Designer**
 
-Here are some ideas to get you started:
+Sportswear and esports designer creating apparel graphics, brand identities, and digital experiences. I bring a textile engineering background to turning creative ideas into polished, production-ready visuals.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Design:** Sportswear and apparel graphics, esports branding, visual identity, and print-ready artwork
+- **Digital:** UI/UX design, user-centered thinking, and responsive interfaces
+- **Tools:** Adobe Illustrator, Adobe Photoshop, and Figma
+- **Based in:** Dhaka, Bangladesh
+
+## Selected work
+
+- [Restaurant Management System](https://github.com/kaosarx5/RestaurantManagement-System) — a Java console application for managing a restaurant menu, customer orders, bills, and sales.
+- [More GitHub projects](https://github.com/kaosarx5)
+
+## Portfolios & contributor accounts
+
+- [Behance portfolio](https://www.behance.net/kaosar05)
+- [Shutterstock contributor profile](https://www.shutterstock.com/g/KaosarX5)
+- [Adobe Stock contributor profile](https://stock.adobe.com/contributor/210947364/kaosarx5)
+
+## Education
+
+- **B.Sc. in Computer Science & Engineering** — Bangladesh University of Business & Technology (BUBT), expected 2028
+- **Diploma in Textile Engineering** — Shyamoli Ideal Textile & Engineering College, 2019–2023
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/kaosarx5)
